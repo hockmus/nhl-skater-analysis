@@ -1,8 +1,8 @@
 # NHL Skater Analysis (2025-26)
 
 ## Overview
-This project analyze NHL skater data from the 2025-26 season, looking at how ice time relates
-to total points and points per 60 minutes, and how forwards compare to defensemen I did this 
+This project analyzes NHL skater data from the 2025-26 season, looking at how ice time relates
+to total points and points per 60 minutes, and how forwards compare to defensemen. I did this 
 to analyze which top players in the NHL were most efficient in their point production, as well 
 as to see the gap in scoring between forwards and defensemen. 
 
@@ -14,7 +14,7 @@ by skaters who played a small number of games. I combined all Centers, Left Wing
 into one category, F (Forwards), for easier comparison with defensemen. 
 
 ## Questions and findings
-1. **Top scorers per 60:** Nikita Kucherov (TBL) led all skaters with at least 41 games with 5.05 points per 60 minutes, which was 0.66 more points per 60 than Connor McDavid (EDM)
+1. **Top scorers per 60:** Nikita Kucherov (TBL) led all skaters with at least 41 games with 5.05 points per 60 minutes, which was 0.66 more points per 60 than Connor McDavid (EDM), the next highest leader.
 
 | name              | team   | position   |   games_played |   points_per_60 |   icetime |
 |:------------------|:-------|:-----------|---------------:|----------------:|----------:|
