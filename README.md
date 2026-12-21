@@ -37,7 +37,7 @@ into one category, F (Forwards), for easier comparison with defensemen.
 ## Limitations / next steps
 Per-60 includes power play time; a 5-on-5 comparison; a regression line; an R version.
 Points per 60 uses all situations, so players who score a lot on the powerplay may look better
-than their even-strength play deserves. A 5-on-5 comparison would address this. W 
+than their even-strength play deserves. In the future, a 5-on-5 specific comparison would help us address this. 
 
 ## How to run
 1. Download the skater data from MoneyPuck into `data/` and name it `skaters_2025_26.csv`.
